@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>MP_WhiteBoard</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a8462"/>
+      <stop offset="1" stop-color="#1f4a37"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <!-- easel legs -->
+  <path d="M46 90 L36 112 M82 90 L92 112" stroke="#d9b277" stroke-width="6" stroke-linecap="round"/>
+  <!-- board -->
+  <rect x="18" y="22" width="92" height="66" rx="8" fill="#ffffff"/>
+  <rect x="18" y="22" width="92" height="66" rx="8" fill="none" stroke="#d9b277" stroke-width="4"/>
+  <!-- marker tray -->
+  <rect x="24" y="87" width="80" height="6" rx="3" fill="#d9b277"/>
+  <!-- MP written in marker -->
+  <path d="M33 74 V39 L47 58 L61 39 V74" fill="none" stroke="#1971c2" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 74 V39 H84 C98 39 98 59 84 59 H73" fill="none" stroke="#e03131" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- marker pen -->
+  <g transform="rotate(-38 101 99)">
+    <rect x="86" y="94" width="26" height="10" rx="3" fill="#fcc419"/>
+    <path d="M112 95.5 L119 99 L112 102.5 Z" fill="#1e1e1e"/>
+    <rect x="84" y="94" width="5" height="10" rx="2" fill="#e6a700"/>
+  </g>
+</svg>

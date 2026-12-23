@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140">
+  <title>MP_WhiteBoard</title>
+  <image href="logo-icon.svg" x="6" y="6" width="128" height="128"/>
+  <text x="156" y="82" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="50" font-weight="700" fill="#1f4a37">MP<tspan fill="#3a8462">_</tspan>WhiteBoard</text>
+  <text x="158" y="114" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" fill="#5d6b64">Teaching whiteboard for Chrome</text>
+</svg>

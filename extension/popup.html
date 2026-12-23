@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MP_WhiteBoard</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; width: 290px; font: 13px/1.4 "Segoe UI", Roboto, system-ui, sans-serif; color: #1f2933; background: #f6f7f4; }
+  header { display: flex; align-items: center; gap: 10px; padding: 14px 16px 10px; }
+  header img { width: 32px; height: 32px; }
+  header h1 { font-size: 15px; margin: 0; }
+  header p { margin: 0; color: #66707a; font-size: 12px; }
+  .btns { padding: 4px 12px 12px; display: grid; gap: 8px; }
+  button { display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 12px; border: 1px solid #dfe3dc; border-radius: 10px; background: #fff; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+  button:hover { border-color: #2f6b4f; background: #f0f7f2; }
+  button svg { flex: none; width: 22px; height: 22px; stroke: #2f6b4f; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  button b { display: block; font-size: 13.5px; }
+  button span { color: #66707a; font-size: 12px; }
+  kbd { font: 11px ui-monospace, Consolas, monospace; background: #eceee9; border: 1px solid #d6d9d2; border-radius: 4px; padding: 0 4px; }
+  #msg { display: none; margin: 0 12px 12px; padding: 9px 10px; border-radius: 8px; background: #fff4e5; color: #8a4b00; font-size: 12px; }
+  footer { padding: 0 16px 12px; color: #7b848c; font-size: 11.5px; }
+</style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div><h1>MP_WhiteBoard</h1><p>Whiteboard for teaching</p></div>
+  </header>
+  <div class="btns">
+    <button id="open">
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21l4-4 4 4M7 12l3-3 2 2 4-4"/></svg>
+      <div><b>Open whiteboard</b><span>Full-screen board with pages · <kbd>Alt+Shift+W</kbd></span></div>
+    </button>
+    <button id="annotate">
+      <svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg>
+      <div><b>Draw on this page</b><span>Annotate any website · <kbd>Alt+Shift+D</kbd></span></div>
+    </button>
+  </div>
+  <div id="msg"></div>
+  <footer>Your boards are saved automatically in this browser.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

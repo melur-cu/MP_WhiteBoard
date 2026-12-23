@@ -1,0 +1,20 @@
+{
+  "name": "mp-whiteboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MP_WhiteBoard – an OpenBoard-style teaching whiteboard Chrome extension",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "lint": "eslint extension scripts tests",
+    "test": "node tests/smoke.mjs",
+    "build": "bash scripts/build.sh",
+    "ci": "npm run validate && npm run lint && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "playwright": "^1.49.1"
+  }
+}
