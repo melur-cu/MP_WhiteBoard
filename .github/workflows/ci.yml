@@ -46,7 +46,7 @@ jobs:
         run: npm test
       - name: Upload screenshot
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: screenshot
           path: dist/screenshot.png
@@ -60,7 +60,7 @@ jobs:
       - uses: actions/checkout@v4
       - id: build
         run: bash scripts/build.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: MP_WhiteBoard-v${{ steps.build.outputs.version }}
           path: ${{ steps.build.outputs.zip }}
